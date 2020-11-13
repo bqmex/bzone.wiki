@@ -1,4 +1,3 @@
-* dev环境: url: [https://prod-bqmex-bq-front-app.bqmex.com/v1/quotation/tickers](https://prod-bqmex-bq-front-app.bqmex.com/v1/quotation/tickers)
 * prod环境: URL：[https://prod-bqmex-bq-front-app.bqmex.com/v1/quotation/tickers](https://prod-bqmex-bq-front-app.bqmex.com/v1/quotation/tickers)
 
 Response
